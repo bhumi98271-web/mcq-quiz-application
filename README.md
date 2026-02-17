@@ -36,4 +36,4 @@ python main.py
 ---
 
 ## Author
-Bhumi
+Bhumika Dash
